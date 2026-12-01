@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "661416561997",
+    "project_id": "aura-8a9b5",
+    "storage_bucket": "aura-8a9b5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:661416561997:android:189beed4b3467b4fb73b04",
+        "android_client_info": {
+          "package_name": "com.auraclothing.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "661416561997-v2c95obp56h25rpg6nbthddf5dnpl8cl.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.auraclothing.app",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "661416561997-o1gaq6qu08thga7s9v69td9arjnen5ur.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDIx7TfeZmPLBv-OXzqTeCqkijLXxFcvrM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "661416561997-o1gaq6qu08thga7s9v69td9arjnen5ur.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
